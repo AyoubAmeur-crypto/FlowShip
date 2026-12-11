@@ -1,8 +1,10 @@
-# MarketPulse
+<p align="center">
+  <img src="./FinSight_noBg.png" alt="FinSight logo" width="240">
+</p>
 
 **Real-Time Financial Intelligence & Market Monitoring Platform**
 
-MarketPulse is a long-term side project for monitoring financial markets, understanding portfolio exposure, and investigating market developments. This document describes the target product and architecture.
+FinSight is a long-term side project for monitoring financial markets, understanding portfolio exposure, and investigating market developments. This document describes the target product and architecture.
 
 - [Product experience](#product-experience)
 - [Core capabilities](#core-capabilities)
@@ -15,7 +17,7 @@ MarketPulse is a long-term side project for monitoring financial markets, unders
 
 ## Product experience
 
-MarketPulse aims to bring live crypto and stock prices, charts, watchlists, portfolios, alerts, financial news, and market analytics into one workspace. Paper trading, external account synchronization, and real-time notifications extend that workspace as the platform grows. Market monitoring and portfolio analysis deliver value independently of AI. A future agent will use the same deterministic services that power the dashboard.
+FinSight aims to bring live crypto and stock prices, charts, watchlists, portfolios, alerts, financial news, and market analytics into one workspace. Paper trading, external account synchronization, and real-time notifications extend that workspace as the platform grows. Market monitoring and portfolio analysis deliver value independently of AI. A future agent will use the same deterministic services that power the dashboard.
 
 ```text
 Collect → Normalize → Stream → Store → Analyze → Visualize → Alert → Assist
@@ -57,7 +59,7 @@ The dashboard brings together a market overview, live prices, real-time charts, 
 
 ```text
 +-----------------------------------------------------------+
-| MarketPulse                  Search        MAD     User   |
+| FinSight                  Search        MAD     User   |
 +--------------+--------------------------------------------+
 | WATCHLIST    | BTC/USD                         LIVE       |
 | BTC +4.2%    |                                            |
@@ -283,7 +285,7 @@ portfolio-service
 Dashboard
 ```
 
-MarketPulse owns the normalized portfolio representation. Provider adapters translate external identifiers, quantities, and account data at the integration boundary.
+FinSight owns the normalized portfolio representation. Provider adapters translate external identifiers, quantities, and account data at the integration boundary.
 
 ## Infrastructure architecture
 
@@ -376,7 +378,7 @@ Future model    Agent proposes paper trade → User confirms → Paper Trading S
 This tree describes the future repository layout.
 
 ```text
-marketpulse/
+finsight/
 ├── services/
 │   ├── profile-service/
 │   ├── portfolio-service/
