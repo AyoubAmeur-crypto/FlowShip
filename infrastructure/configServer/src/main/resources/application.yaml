@@ -1,12 +1,17 @@
 server:
+  address: 127.0.0.1
   port: 8888
 
 spring:
   application:
     name: configServer
+  profiles:
+    default: native
   cloud:
     config:
       server:
+        native:
+          search-locations: "${FLOWSHIP_CONFIG_LOCATIONS:file:./flowship-config/,file:../../flowship-config/}"
         git:
           uri: https://github.com/AyoubAmeur-crypto/flowship-config.git
           default-label: main
